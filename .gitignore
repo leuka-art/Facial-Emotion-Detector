@@ -224,3 +224,7 @@ __marimo__/
 .streamlit/secrets.toml
 
 Facial-Emotion-Detector.code-workspace
+
+data
+
+fer2013.csv
